@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulse — one moment, every angle</title>
+<meta name="description" content="Pulse: a synchronized BeReal-style moment for festivals. Built at HACKSTAGE, Bucharest, 2026.">
+<meta property="og:title" content="Pulse — one moment, every angle">
+<meta property="og:image" content="poster.jpg">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #000; color: #fff; font: 16px/1.5 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 56px 20px 72px; }
+  .tag { color: #ff4fa3; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
+  h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.05; margin: 8px 0 12px; }
+  .lead { color: #bdbdbd; font-size: 19px; max-width: 680px; margin: 0 0 32px; }
+  video { width: 100%; border-radius: 20px; background: #111; display: block; }
+  ol { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  li { background: #121212; border: 1px solid #222; border-radius: 16px; padding: 18px; }
+  li b { display: block; margin-bottom: 4px; }
+  li span { color: #a8a8a8; font-size: 15px; }
+  .n { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #ff4fa3; color: #000; font-weight: 700; font-size: 14px; margin-bottom: 10px; }
+  footer { color: #777; font-size: 14px; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="tag">HACKSTAGE · Bucharest · 2026</div>
+  <h1>Pulse</h1>
+  <p class="lead">One moment, every angle. When the show peaks, every opted-in attendee gets the same prompt at the same second, films 10 seconds, and the organizer gets the crowd's footage lined up with the stage video.</p>
+  <video controls playsinline preload="metadata" poster="poster.jpg">
+    <source src="Pulse-demo.mp4" type="video/mp4">
+    <a href="Pulse-demo.mp4">Download the demo video</a>
+  </video>
+  <ol>
+    <li><div class="n">1</div><b>The operator fires a moment</b><span>From the operator panel, by hand or from the setlist.</span></li>
+    <li><div class="n">2</div><b>Phones count down together</b><span>The prompt arrives early with an absolute time, so every phone hits zero at the same second.</span></li>
+    <li><div class="n">3</div><b>Attendees film</b><span>Up to 10 seconds, saved on the phone and uploaded when the network allows.</span></li>
+    <li><div class="n">4</div><b>The editor lines it up</b><span>Every angle on one timeline, in sync with the stage video.</span></li>
+  </ol>
+  <footer>The footage is real; the soundtrack is generic. Built in one day at HACKSTAGE 2026.</footer>
+</main>
+</body>
+</html>
